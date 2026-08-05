@@ -1,0 +1,1813 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Favorite Publications in 2026 | Jörg Doku</title>
+  <meta name="description" content="Jörg Doku’s 2026 reading marathon: 179 textbooks, methods, and publications on firms, strategy, organization, operations, technology, and finance.">
+  <meta name="author" content="Jörg Doku">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="theme-color" content="#171411">
+  <link rel="icon" href="favicon.png" type="image/png" sizes="512x512">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <meta property="og:title" content="My Favorite Publications in 2026">
+  <meta property="og:description" content="A 179-work reading marathon across textbooks, methods, and publications.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://jorgdoku.com/my-favorite-publications-in-2026.html">
+  <meta property="og:site_name" content="Jörg Doku">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://jorgdoku.com/og.png">
+  <meta property="article:author" content="https://www.linkedin.com/in/jorgdoku">
+  <meta property="article:published_time" content="2026-08-04T00:00:00-05:00">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@JorgDoku">
+  <meta name="twitter:title" content="My Favorite Publications in 2026">
+  <meta name="twitter:description" content="A 179-work reading marathon across textbooks, methods, and publications.">
+  <meta name="twitter:image" content="https://jorgdoku.com/og.png">
+
+  <link rel="stylesheet" href="stylesheets/styles.css">
+  <style>
+    .publications-page .site-shell {
+      max-width: 80rem;
+    }
+
+    .publications-main {
+      max-width: none;
+    }
+
+    .publications-hero {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(13rem, 0.45fr);
+      gap: clamp(2rem, 7vw, 7rem);
+      overflow: hidden;
+      padding: clamp(2.5rem, 7vw, 5.75rem);
+      background:
+        radial-gradient(circle at 87% 12%, rgba(216, 183, 120, 0.14), transparent 30%),
+        #171411;
+      color: #f5f2eb;
+    }
+
+    .publications-hero::after {
+      position: absolute;
+      top: -8rem;
+      right: -8rem;
+      width: 24rem;
+      height: 24rem;
+      border: 1px solid rgba(216, 183, 120, 0.23);
+      border-radius: 50%;
+      content: "";
+      pointer-events: none;
+    }
+
+    .publications-hero-copy,
+    .publications-edition,
+    .publications-stats {
+      position: relative;
+      z-index: 1;
+    }
+
+    .publications-hero .eyebrow {
+      color: #c7bda9;
+    }
+
+    .publications-hero h1 {
+      max-width: 12ch;
+      margin: 0 0 2rem;
+      font-family: var(--sans);
+      font-size: clamp(3.1rem, 7.5vw, 6.7rem);
+      font-weight: 600;
+      letter-spacing: -0.045em;
+      line-height: 0.91;
+    }
+
+    .publications-intro {
+      max-width: 43rem;
+      margin: 0;
+      color: #d8d0c5;
+      font-size: clamp(1.08rem, 2vw, 1.32rem);
+      line-height: 1.55;
+    }
+
+    .publications-byline {
+      margin: 1.75rem 0 0;
+      color: #aaa094;
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      line-height: 1.5;
+    }
+
+    .publications-byline a {
+      color: #ddd5ca;
+    }
+
+    .publications-edition {
+      display: flex;
+      align-self: start;
+      flex-direction: column;
+      min-height: 13rem;
+      padding: 1.1rem 0 0 1.5rem;
+      border-top: 1px solid rgba(245, 242, 235, 0.28);
+      border-left: 1px solid rgba(245, 242, 235, 0.28);
+      color: #aaa094;
+      font-family: var(--sans);
+      font-size: 0.7rem;
+      letter-spacing: 0.09em;
+      line-height: 1.45;
+      text-transform: uppercase;
+    }
+
+    .publications-edition strong {
+      margin: 0.3rem 0 auto;
+      color: #d8b778;
+      font-size: clamp(2.6rem, 5vw, 4.8rem);
+      font-weight: 500;
+      letter-spacing: -0.055em;
+      line-height: 1;
+    }
+
+    .publications-stats {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin: clamp(2.5rem, 6vw, 5rem) 0 0;
+      padding: 0;
+      border-top: 1px solid rgba(245, 242, 235, 0.25);
+    }
+
+    .publications-stats div {
+      padding: 1.25rem 1.25rem 0 0;
+      border-right: 1px solid rgba(245, 242, 235, 0.25);
+    }
+
+    .publications-stats div:not(:first-child) {
+      padding-left: 1.25rem;
+    }
+
+    .publications-stats div:last-child {
+      border-right: 0;
+    }
+
+    .publications-stats dt {
+      color: #aaa094;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .publications-stats dd {
+      margin: 0.25rem 0 0;
+      font-size: clamp(2rem, 4vw, 3.8rem);
+      font-weight: 500;
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+
+    .publication-index {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin: clamp(4rem, 8vw, 7rem) clamp(0rem, 3vw, 2.5rem) 0;
+      border-top: 1px solid var(--text);
+      border-left: 1px solid var(--line);
+    }
+
+    .publication-index a {
+      display: flex;
+      min-height: 4.5rem;
+      gap: 1rem;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 1.15rem;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 0.82rem;
+      line-height: 1.3;
+      text-decoration: none;
+    }
+
+    .publication-index a:hover,
+    .publication-index a:focus-visible {
+      background: rgba(138, 104, 50, 0.075);
+    }
+
+    .publication-index small {
+      color: var(--subtle);
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+    }
+
+    .publication-section {
+      padding: clamp(4.5rem, 8vw, 7rem) clamp(0rem, 3vw, 2.5rem) 0;
+      scroll-margin-top: 1.5rem;
+    }
+
+    .publication-section-header {
+      display: grid;
+      grid-template-columns: 4rem minmax(0, 1fr) auto;
+      gap: 1rem 1.5rem;
+      align-items: end;
+      margin-bottom: 2.2rem;
+    }
+
+    .publication-section-index {
+      align-self: start;
+      padding-top: 0.25rem;
+      color: var(--subtle);
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+    }
+
+    .publication-section-header h2 {
+      max-width: 19ch;
+      margin: 0;
+      font-family: var(--sans);
+      font-size: clamp(2.1rem, 4.7vw, 4.25rem);
+      font-weight: 600;
+      letter-spacing: -0.035em;
+      line-height: 0.98;
+    }
+
+    .publication-count {
+      padding-bottom: 0.35rem;
+      color: var(--muted);
+      font-family: var(--sans);
+      font-size: 0.75rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .publication-list {
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--text);
+      list-style: none;
+    }
+
+    .publication-item {
+      display: grid;
+      grid-template-columns: 4rem minmax(0, 1fr);
+      gap: 1.5rem;
+      min-height: 5.6rem;
+      align-items: center;
+      padding: 1.1rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .publication-number {
+      align-self: start;
+      padding-top: 0.25rem;
+      color: var(--subtle);
+      font-family: var(--sans);
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+    }
+
+    .publication-item cite {
+      display: block;
+      max-width: 58rem;
+      font-family: var(--sans);
+      font-size: clamp(1.05rem, 2vw, 1.42rem);
+      font-style: normal;
+      font-weight: 540;
+      letter-spacing: -0.012em;
+      line-height: 1.25;
+    }
+
+    .publication-author {
+      display: block;
+      margin-top: 0.35rem;
+      color: var(--muted);
+      font-size: 0.94rem;
+      line-height: 1.45;
+    }
+
+    .publications-closing {
+      display: grid;
+      grid-template-columns: minmax(8rem, 0.35fr) minmax(0, 1.65fr);
+      gap: 1.5rem 3rem;
+      margin: clamp(4.5rem, 9vw, 8rem) clamp(0rem, 3vw, 2.5rem) 0;
+      padding: clamp(2rem, 6vw, 4rem);
+      border: 1px solid var(--line);
+    }
+
+    .publications-closing > p:last-child {
+      max-width: 44rem;
+      margin: 0;
+      font-size: clamp(1.3rem, 2.6vw, 2rem);
+      line-height: 1.38;
+    }
+
+    @media (max-width: 840px) {
+      .publications-hero,
+      .publications-closing {
+        grid-template-columns: 1fr;
+      }
+
+      .publications-edition {
+        min-height: 10rem;
+      }
+
+      .publication-index {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .publications-hero {
+        margin-inline: -1.1rem;
+        padding: 3rem 1.1rem;
+      }
+
+      .publications-hero h1 {
+        font-size: clamp(3.1rem, 15vw, 4.5rem);
+      }
+
+      .publications-stats div {
+        padding-right: 0.7rem;
+      }
+
+      .publications-stats div:not(:first-child) {
+        padding-left: 0.7rem;
+      }
+
+      .publication-index {
+        grid-template-columns: 1fr;
+      }
+
+      .publication-section-header {
+        grid-template-columns: 2.25rem minmax(0, 1fr);
+      }
+
+      .publication-count {
+        grid-column: 2;
+        padding-bottom: 0;
+      }
+
+      .publication-item {
+        grid-template-columns: 2.25rem minmax(0, 1fr);
+        gap: 0.8rem;
+      }
+
+      .publications-closing {
+        padding: 2rem 1.4rem;
+      }
+    }
+  </style>
+  <script src="javascripts/site-config.js" defer></script>
+  <script src="javascripts/site.js" defer></script>
+</head>
+<body class="publications-page">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="site-brand" href="index.html">Jörg Doku</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="bio.html">Experience</a>
+        <a href="books.html">Writing</a>
+        <a data-contact="email" href="mailto:jorgdoku@gmail.com">Contact</a>
+      </nav>
+    </header>
+
+    <main class="publications-main" id="main-content">
+      <article>
+        <header class="publications-hero">
+          <div class="publications-hero-copy">
+            <p class="eyebrow">Reading Marathon · 2026</p>
+            <h1>My favorite publications in 2026.</h1>
+            <p class="publications-intro">A working canon of textbooks, methods, and publications on the nature of firms, strategy, organization, operations, technology, and financial contracting.</p>
+            <p class="publications-byline">By <a href="bio.html" rel="author">Jörg Doku</a> · <time datetime="2026-08-04">Tuesday, August 4th, 2026</time></p>
+          </div>
+
+          <div class="publications-edition">
+            <span>Edition</span>
+            <strong>2026</strong>
+            <span>Firms · Systems · Capital</span>
+          </div>
+
+          <dl class="publications-stats">
+            <div>
+              <dt>Works</dt>
+              <dd>179</dd>
+            </div>
+            <div>
+              <dt>Sections</dt>
+              <dd>09</dd>
+            </div>
+            <div>
+              <dt>Year</dt>
+              <dd>26</dd>
+            </div>
+          </dl>
+        </header>
+
+        <nav class="publication-index" aria-label="Publication categories">
+            <a href="#textbooks-primary"><span>Textbooks, Primary</span><small>08</small></a>
+            <a href="#textbooks-secondary"><span>Textbooks, Secondary</span><small>17</small></a>
+            <a href="#textbooks-tertiary"><span>Textbooks, Tertiary</span><small>09</small></a>
+            <a href="#textbooks-advanced-reference"><span>Textbooks, Advanced Reference</span><small>05</small></a>
+            <a href="#methods"><span>Methods</span><small>01</small></a>
+            <a href="#publications-core-canon"><span>Publications, Core Canon</span><small>96</small></a>
+            <a href="#publications-advanced-extensions"><span>Publications, Advanced General-Canon Extensions</span><small>07</small></a>
+            <a href="#publications-doku-assurance"><span>Publications, Doku Assurance and Financial Contracting</span><small>05</small></a>
+            <a href="#publications-further"><span>Publications, Further</span><small>31</small></a>
+        </nav>
+
+          <section class="publication-section" id="textbooks-primary" aria-labelledby="textbooks-primary-heading">
+            <header class="publication-section-header">
+              <span class="publication-section-index">01</span>
+              <div>
+                <p class="eyebrow">Textbooks</p>
+                <h2 id="textbooks-primary-heading">Primary</h2>
+              </div>
+              <span class="publication-count">8 works</span>
+            </header>
+            <ol class="publication-list">
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">001</span>
+                <div>
+                  <cite>Valuation: Measuring and Managing the Value of Companies</cite>
+                  <span class="publication-author">By Tim Koller, Marc Goedhart, and David Wessels</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">002</span>
+                <div>
+                  <cite>Design Rules, Volume 1: The Power of Modularity</cite>
+                  <span class="publication-author">By Carliss Baldwin and Kim Clark</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">003</span>
+                <div>
+                  <cite>Design Rules, Volume 2: How Technology Shapes Organizations</cite>
+                  <span class="publication-author">By Carliss Baldwin</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">004</span>
+                <div>
+                  <cite>Factory Physics</cite>
+                  <span class="publication-author">By Wallace Hopp and Mark Spearman</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">005</span>
+                <div>
+                  <cite>System Architecture: Strategy and Product Development for Complex Systems</cite>
+                  <span class="publication-author">By Edward Crawley, Bruce Cameron, and Daniel Selva</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">006</span>
+                <div>
+                  <cite>A Behavioral Theory of the Firm</cite>
+                  <span class="publication-author">By Richard Cyert and James March</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">007</span>
+                <div>
+                  <cite>Economics, Organization and Management</cite>
+                  <span class="publication-author">By Paul Milgrom and John Roberts</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">008</span>
+                <div>
+                  <cite>An Evolutionary Theory of Economic Change</cite>
+                  <span class="publication-author">By Richard Nelson and Sidney Winter</span>
+                </div>
+              </li>
+            </ol>
+          </section>
+
+          <section class="publication-section" id="textbooks-secondary" aria-labelledby="textbooks-secondary-heading">
+            <header class="publication-section-header">
+              <span class="publication-section-index">02</span>
+              <div>
+                <p class="eyebrow">Textbooks</p>
+                <h2 id="textbooks-secondary-heading">Secondary</h2>
+              </div>
+              <span class="publication-count">17 works</span>
+            </header>
+            <ol class="publication-list">
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">009</span>
+                <div>
+                  <cite>Business Dynamics: Systems Thinking and Modeling for a Complex World</cite>
+                  <span class="publication-author">By John Sterman</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">010</span>
+                <div>
+                  <cite>Economics of Strategy</cite>
+                  <span class="publication-author">By David Besanko et al.</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">011</span>
+                <div>
+                  <cite>Game Theory for Applied Economists</cite>
+                  <span class="publication-author">By Robert Gibbons</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">012</span>
+                <div>
+                  <cite>Industrial Organization: Markets and Strategies</cite>
+                  <span class="publication-author">By Paul Belleflamme and Martin Peitz</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">013</span>
+                <div>
+                  <cite>The Theory of Industrial Organization</cite>
+                  <span class="publication-author">By Jean Tirole</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">014</span>
+                <div>
+                  <cite>Sunk Costs and Market Structure: Price Competition, Advertising, and the Evolution of Concentration</cite>
+                  <span class="publication-author">By John Sutton</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">015</span>
+                <div>
+                  <cite>The Theory of the Growth of the Firm</cite>
+                  <span class="publication-author">By Edith Penrose</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">016</span>
+                <div>
+                  <cite>Decision Analysis for Management Judgment</cite>
+                  <span class="publication-author">By Paul Goodwin and George Wright</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">017</span>
+                <div>
+                  <cite>Information Rules</cite>
+                  <span class="publication-author">By Carl Shapiro and Hal Varian</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">018</span>
+                <div>
+                  <cite>The Modern Firm</cite>
+                  <span class="publication-author">By John Roberts</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">019</span>
+                <div>
+                  <cite>Financial Statement Analysis and Security Valuation</cite>
+                  <span class="publication-author">By Stephen Penman</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">020</span>
+                <div>
+                  <cite>Corporate Finance</cite>
+                  <span class="publication-author">By Jonathan Berk and Peter DeMarzo</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">021</span>
+                <div>
+                  <cite>Managerial Economics and Organizational Architecture</cite>
+                  <span class="publication-author">By James Brickley, Clifford Smith, and Jerold Zimmerman</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">022</span>
+                <div>
+                  <cite>Managing the Resource Allocation Process: A Study of Corporate Planning and Investment</cite>
+                  <span class="publication-author">By Joseph Bower</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">023</span>
+                <div>
+                  <cite>Investment Under Uncertainty</cite>
+                  <span class="publication-author">By Avinash Dixit and Robert Pindyck</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">024</span>
+                <div>
+                  <cite>The Principles of Product Development Flow</cite>
+                  <span class="publication-author">By Donald Reinertsen</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">025</span>
+                <div>
+                  <cite>The Sciences of the Artificial</cite>
+                  <span class="publication-author">By Herbert Simon</span>
+                </div>
+              </li>
+            </ol>
+          </section>
+
+          <section class="publication-section" id="textbooks-tertiary" aria-labelledby="textbooks-tertiary-heading">
+            <header class="publication-section-header">
+              <span class="publication-section-index">03</span>
+              <div>
+                <p class="eyebrow">Textbooks</p>
+                <h2 id="textbooks-tertiary-heading">Tertiary</h2>
+              </div>
+              <span class="publication-count">9 works</span>
+            </header>
+            <ol class="publication-list">
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">026</span>
+                <div>
+                  <cite>Contract Theory</cite>
+                  <span class="publication-author">By Patrick Bolton and Mathias Dewatripont</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">027</span>
+                <div>
+                  <cite>Pricing and Revenue Optimization</cite>
+                  <span class="publication-author">By Robert Phillips</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">028</span>
+                <div>
+                  <cite>Matching Supply with Demand</cite>
+                  <span class="publication-author">By Gérard Cachon and Christian Terwiesch</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">029</span>
+                <div>
+                  <cite>Supply Chain Management: Strategy, Planning, and Operation</cite>
+                  <span class="publication-author">By Sunil Chopra</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">030</span>
+                <div>
+                  <cite>The Economic Institutions of Capitalism</cite>
+                  <span class="publication-author">By Oliver Williamson</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">031</span>
+                <div>
+                  <cite>Scale and Scope: The Dynamics of Industrial Capitalism</cite>
+                  <span class="publication-author">By Alfred Chandler Jr.</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">032</span>
+                <div>
+                  <cite>Innovation and Incentives</cite>
+                  <span class="publication-author">By Suzanne Scotchmer</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">033</span>
+                <div>
+                  <cite>The Evolution of a Manufacturing System at Toyota</cite>
+                  <span class="publication-author">By Takahiro Fujimoto</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">034</span>
+                <div>
+                  <cite>Engineering a Safer World</cite>
+                  <span class="publication-author">By Nancy Leveson</span>
+                </div>
+              </li>
+            </ol>
+          </section>
+
+          <section class="publication-section" id="textbooks-advanced-reference" aria-labelledby="textbooks-advanced-reference-heading">
+            <header class="publication-section-header">
+              <span class="publication-section-index">04</span>
+              <div>
+                <p class="eyebrow">Textbooks</p>
+                <h2 id="textbooks-advanced-reference-heading">Advanced Reference</h2>
+              </div>
+              <span class="publication-count">5 works</span>
+            </header>
+            <ol class="publication-list">
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">035</span>
+                <div>
+                  <cite>Supply Chain Science</cite>
+                  <span class="publication-author">By Wallace Hopp</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">036</span>
+                <div>
+                  <cite>Operations Management</cite>
+                  <span class="publication-author">By Gérard Cachon and Christian Terwiesch</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">037</span>
+                <div>
+                  <cite>Organizations</cite>
+                  <span class="publication-author">By James March and Herbert Simon</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">038</span>
+                <div>
+                  <cite>The Handbook of Organizational Economics</cite>
+                  <span class="publication-author">Edited by Robert Gibbons and John Roberts</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">039</span>
+                <div>
+                  <cite>The Theory of Corporate Finance</cite>
+                  <span class="publication-author">By Jean Tirole</span>
+                </div>
+              </li>
+            </ol>
+          </section>
+
+          <section class="publication-section" id="methods" aria-labelledby="methods-heading">
+            <header class="publication-section-header">
+              <span class="publication-section-index">05</span>
+              <div>
+                <p class="eyebrow">Methods</p>
+                <h2 id="methods-heading">Methods</h2>
+              </div>
+              <span class="publication-count">1 work</span>
+            </header>
+            <ol class="publication-list">
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">040</span>
+                <div>
+                  <cite>Causal Inference: The Mixtape</cite>
+                  <span class="publication-author">By Scott Cunningham</span>
+                </div>
+              </li>
+            </ol>
+          </section>
+
+          <section class="publication-section" id="publications-core-canon" aria-labelledby="publications-core-canon-heading">
+            <header class="publication-section-header">
+              <span class="publication-section-index">06</span>
+              <div>
+                <p class="eyebrow">Publications</p>
+                <h2 id="publications-core-canon-heading">Core Canon</h2>
+              </div>
+              <span class="publication-count">96 works</span>
+            </header>
+            <ol class="publication-list">
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">041</span>
+                <div>
+                  <cite>The Nature of the Firm</cite>
+                  <span class="publication-author">By Ronald Coase</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">042</span>
+                <div>
+                  <cite>The Use of Knowledge in Society</cite>
+                  <span class="publication-author">By F. A. Hayek</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">043</span>
+                <div>
+                  <cite>The Division of Labor Is Limited by the Extent of the Market</cite>
+                  <span class="publication-author">By George J. Stigler</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">044</span>
+                <div>
+                  <cite>The Organisation of Industry</cite>
+                  <span class="publication-author">By G. B. Richardson</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">045</span>
+                <div>
+                  <cite>Production, Information Costs, and Economic Organization</cite>
+                  <span class="publication-author">By Armen Alchian and Harold Demsetz</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">046</span>
+                <div>
+                  <cite>The Market for “Lemons”: Quality Uncertainty and the Market Mechanism</cite>
+                  <span class="publication-author">By George A. Akerlof</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">047</span>
+                <div>
+                  <cite>Moral Hazard and Observability</cite>
+                  <span class="publication-author">By Bengt Holmström</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">048</span>
+                <div>
+                  <cite>Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure</cite>
+                  <span class="publication-author">By Michael Jensen and William Meckling</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">049</span>
+                <div>
+                  <cite>Transaction-Cost Economics: The Governance of Contractual Relations</cite>
+                  <span class="publication-author">By Oliver Williamson</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">050</span>
+                <div>
+                  <cite>Vertical Integration, Appropriable Rents, and the Competitive Contracting Process</cite>
+                  <span class="publication-author">By Benjamin Klein, Robert Crawford, and Armen Alchian</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">051</span>
+                <div>
+                  <cite>The Costs and Benefits of Ownership: A Theory of Vertical and Lateral Integration</cite>
+                  <span class="publication-author">By Sanford Grossman and Oliver Hart</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">052</span>
+                <div>
+                  <cite>Property Rights and the Nature of the Firm</cite>
+                  <span class="publication-author">By Oliver Hart and John Moore</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">053</span>
+                <div>
+                  <cite>Formal and Real Authority in Organizations</cite>
+                  <span class="publication-author">By Philippe Aghion and Jean Tirole</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">054</span>
+                <div>
+                  <cite>Relational Contracts and the Theory of the Firm</cite>
+                  <span class="publication-author">By George Baker, Robert Gibbons, and Kevin Murphy</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">055</span>
+                <div>
+                  <cite>Multitask Principal-Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design</cite>
+                  <span class="publication-author">By Bengt Holmström and Paul Milgrom</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">056</span>
+                <div>
+                  <cite>Power in a Theory of the Firm</cite>
+                  <span class="publication-author">By Raghuram Rajan and Luigi Zingales</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">057</span>
+                <div>
+                  <cite>Hierarchies and the Organization of Knowledge in Production</cite>
+                  <span class="publication-author">By Luis Garicano</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">058</span>
+                <div>
+                  <cite>Towards an Attention-Based View of the Firm</cite>
+                  <span class="publication-author">By William Ocasio</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">059</span>
+                <div>
+                  <cite>A Resource-Based View of the Firm</cite>
+                  <span class="publication-author">By Birger Wernerfelt</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">060</span>
+                <div>
+                  <cite>Asset Stock Accumulation and Sustainability of Competitive Advantage</cite>
+                  <span class="publication-author">By Ingemar Dierickx and Karel Cool</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">061</span>
+                <div>
+                  <cite>Firm Resources and Sustained Competitive Advantage</cite>
+                  <span class="publication-author">By Jay Barney</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">062</span>
+                <div>
+                  <cite>The Cornerstones of Competitive Advantage: A Resource-Based View</cite>
+                  <span class="publication-author">By Margaret Peteraf</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">063</span>
+                <div>
+                  <cite>Strategic Factor Markets: Expectations, Luck, and Business Strategy</cite>
+                  <span class="publication-author">By Jay Barney</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">064</span>
+                <div>
+                  <cite>The Economic Implications of Learning by Doing</cite>
+                  <span class="publication-author">By Kenneth J. Arrow</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">065</span>
+                <div>
+                  <cite>Core Capabilities and Core Rigidities: A Paradox in Managing New Product Development</cite>
+                  <span class="publication-author">By Dorothy Leonard-Barton</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">066</span>
+                <div>
+                  <cite>Dynamic Capabilities and Strategic Management</cite>
+                  <span class="publication-author">By David Teece, Gary Pisano, and Amy Shuen</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">067</span>
+                <div>
+                  <cite>Dynamic Capabilities: What Are They?</cite>
+                  <span class="publication-author">By Kathleen Eisenhardt and Jeffrey Martin</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">068</span>
+                <div>
+                  <cite>Understanding Dynamic Capabilities</cite>
+                  <span class="publication-author">By Sidney Winter</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">069</span>
+                <div>
+                  <cite>Explicating Dynamic Capabilities: The Nature and Microfoundations of (Sustainable) Enterprise Performance</cite>
+                  <span class="publication-author">By David Teece</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">070</span>
+                <div>
+                  <cite>The Dynamic Resource-Based View: Capability Lifecycles</cite>
+                  <span class="publication-author">By Constance E. Helfat and Margaret A. Peteraf</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">071</span>
+                <div>
+                  <cite>Absorptive Capacity: A New Perspective on Learning and Innovation</cite>
+                  <span class="publication-author">By Wesley Cohen and Daniel Levinthal</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">072</span>
+                <div>
+                  <cite>Exploration and Exploitation in Organizational Learning</cite>
+                  <span class="publication-author">By James March</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">073</span>
+                <div>
+                  <cite>The Myopia of Learning</cite>
+                  <span class="publication-author">By Daniel A. Levinthal and James G. March</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">074</span>
+                <div>
+                  <cite>Adaptation on Rugged Landscapes</cite>
+                  <span class="publication-author">By Daniel Levinthal</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">075</span>
+                <div>
+                  <cite>Imitation of Complex Strategies</cite>
+                  <span class="publication-author">By Jan Rivkin</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">076</span>
+                <div>
+                  <cite>Evolution Toward Fit</cite>
+                  <span class="publication-author">By Nicolaj Siggelkow</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">077</span>
+                <div>
+                  <cite>Capabilities, Cognition, and Inertia: Evidence from Digital Imaging</cite>
+                  <span class="publication-author">By Mary Tripsas and Giovanni Gavetti</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">078</span>
+                <div>
+                  <cite>Knowledge of the Firm, Combinative Capabilities, and the Replication of Technology</cite>
+                  <span class="publication-author">By Bruce Kogut and Udo Zander</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">079</span>
+                <div>
+                  <cite>Replication as Strategy</cite>
+                  <span class="publication-author">By Sidney G. Winter and Gabriel Szulanski</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">080</span>
+                <div>
+                  <cite>Exploring Internal Stickiness: Impediments to the Transfer of Best Practice Within the Firm</cite>
+                  <span class="publication-author">By Gabriel Szulanski</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">081</span>
+                <div>
+                  <cite>Toward a Knowledge-Based Theory of the Firm</cite>
+                  <span class="publication-author">By Robert M. Grant</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">082</span>
+                <div>
+                  <cite>A Knowledge-Based Theory of the Firm: The Problem-Solving Perspective</cite>
+                  <span class="publication-author">By Jack A. Nickerson and Todd R. Zenger</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">083</span>
+                <div>
+                  <cite>The Co-Evolution of Capabilities and Transaction Costs: Explaining the Institutional Structure of Production</cite>
+                  <span class="publication-author">By Michael G. Jacobides and Sidney G. Winter</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">084</span>
+                <div>
+                  <cite>The Relational View: Cooperative Strategy and Sources of Interorganizational Competitive Advantage</cite>
+                  <span class="publication-author">By Jeffrey H. Dyer and Harbir Singh</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">085</span>
+                <div>
+                  <cite>The Architecture of Complexity</cite>
+                  <span class="publication-author">By Herbert Simon</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">086</span>
+                <div>
+                  <cite>Technological Paradigms and Technological Trajectories</cite>
+                  <span class="publication-author">By Giovanni Dosi</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">087</span>
+                <div>
+                  <cite>Architectural Innovation: The Reconfiguration of Existing Product Technologies and the Failure of Established Firms</cite>
+                  <span class="publication-author">By Rebecca Henderson and Kim Clark</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">088</span>
+                <div>
+                  <cite>The Role of Product Architecture in the Manufacturing Firm</cite>
+                  <span class="publication-author">By Karl Ulrich</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">089</span>
+                <div>
+                  <cite>Modularity, Flexibility, and Knowledge Management in Product and Organization Design</cite>
+                  <span class="publication-author">By Ron Sanchez and Joseph Mahoney</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">090</span>
+                <div>
+                  <cite>Where Do Transactions Come From? Modularity, Transactions, and the Boundaries of Firms</cite>
+                  <span class="publication-author">By Carliss Baldwin</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">091</span>
+                <div>
+                  <cite>The Mirroring Hypothesis: Theory, Evidence, and Exceptions</cite>
+                  <span class="publication-author">By Lyra J. Colfer and Carliss Y. Baldwin</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">092</span>
+                <div>
+                  <cite>Toward a General Modular Systems Theory and Its Application to Interfirm Product Modularity</cite>
+                  <span class="publication-author">By Melissa A. Schilling</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">093</span>
+                <div>
+                  <cite>Bottlenecks, Modules and Dynamic Architectural Capabilities</cite>
+                  <span class="publication-author">By Carliss Baldwin</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">094</span>
+                <div>
+                  <cite>Modularity and Intellectual Property Protection</cite>
+                  <span class="publication-author">By Carliss Baldwin and Joachim Henkel</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">095</span>
+                <div>
+                  <cite>When Open Architecture Beats Closed: The Entrepreneurial Use of Architectural Knowledge</cite>
+                  <span class="publication-author">By Carliss Baldwin</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">096</span>
+                <div>
+                  <cite>The Economics of Modern Manufacturing: Technology, Strategy, and Organization</cite>
+                  <span class="publication-author">By Paul Milgrom and John Roberts</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">097</span>
+                <div>
+                  <cite>Complementarities and Fit: Strategy, Structure, and Organizational Change in Manufacturing</cite>
+                  <span class="publication-author">By Paul Milgrom and John Roberts</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">098</span>
+                <div>
+                  <cite>Knowledge Specialization, Organizational Coupling, and the Boundaries of the Firm: Why Do Firms Know More Than They Make?</cite>
+                  <span class="publication-author">By Stefano Brusoni, Andrea Prencipe, and Keith Pavitt</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">099</span>
+                <div>
+                  <cite>Knowledge Partitioning in the Interfirm Division of Labor: The Case of Automotive Product Development</cite>
+                  <span class="publication-author">By Akira Takeishi</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">100</span>
+                <div>
+                  <cite>Manufacturing: Missing Link in Corporate Strategy</cite>
+                  <span class="publication-author">By Wickham Skinner</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">101</span>
+                <div>
+                  <cite>Link Manufacturing Process and Product Life Cycles</cite>
+                  <span class="publication-author">By Robert Hayes and Steven Wheelwright</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">102</span>
+                <div>
+                  <cite>What Is the Right Supply Chain for Your Product?</cite>
+                  <span class="publication-author">By Marshall Fisher</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">103</span>
+                <div>
+                  <cite>Information Distortion in a Supply Chain: The Bullwhip Effect</cite>
+                  <span class="publication-author">By Hau Lee, V. Padmanabhan, and Seungjin Whang</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">104</span>
+                <div>
+                  <cite>Supply Chain Coordination with Contracts</cite>
+                  <span class="publication-author">By Gérard Cachon</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">105</span>
+                <div>
+                  <cite>Managing Experimentation in the Design of New Products</cite>
+                  <span class="publication-author">By Stefan Thomke</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">106</span>
+                <div>
+                  <cite>Profiting from Technological Innovation: Implications for Integration, Collaboration, Licensing and Public Policy</cite>
+                  <span class="publication-author">By David Teece</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">107</span>
+                <div>
+                  <cite>Network Externalities, Competition, and Compatibility</cite>
+                  <span class="publication-author">By Michael Katz and Carl Shapiro</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">108</span>
+                <div>
+                  <cite>Standardization, Compatibility, and Innovation</cite>
+                  <span class="publication-author">By Joseph Farrell and Garth Saloner</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">109</span>
+                <div>
+                  <cite>Platform Competition in Two-Sided Markets</cite>
+                  <span class="publication-author">By Jean-Charles Rochet and Jean Tirole</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">110</span>
+                <div>
+                  <cite>Two-Sided Network Effects: A Theory of Information Product Design</cite>
+                  <span class="publication-author">By Geoffrey Parker and Marshall Van Alstyne</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">111</span>
+                <div>
+                  <cite>Competition in Two-Sided Markets</cite>
+                  <span class="publication-author">By Mark Armstrong</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">112</span>
+                <div>
+                  <cite>The Architecture of Platforms: A Unified View</cite>
+                  <span class="publication-author">By Carliss Baldwin and Jason Woodard</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">113</span>
+                <div>
+                  <cite>Platform Envelopment</cite>
+                  <span class="publication-author">By Thomas Eisenmann, Geoffrey Parker, and Marshall Van Alstyne</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">114</span>
+                <div>
+                  <cite>Open Platform Strategies and Innovation: Granting Access versus Devolving Control</cite>
+                  <span class="publication-author">By Kevin Boudreau</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">115</span>
+                <div>
+                  <cite>Ecosystem as Structure: An Actionable Construct for Strategy</cite>
+                  <span class="publication-author">By Ron Adner</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">116</span>
+                <div>
+                  <cite>Towards a Theory of Ecosystems</cite>
+                  <span class="publication-author">By Michael Jacobides, Carmelo Cennamo, and Annabelle Gawer</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">117</span>
+                <div>
+                  <cite>Value Creation in Innovation Ecosystems: How the Structure of Technological Interdependence Affects Firm Performance in New Technology Generations</cite>
+                  <span class="publication-author">By Ron Adner and Rahul Kapoor</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">118</span>
+                <div>
+                  <cite>A Demand-Based Perspective on Sustainable Competitive Advantage</cite>
+                  <span class="publication-author">By Ron Adner and Peter Zemsky</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">119</span>
+                <div>
+                  <cite>The Product Market and the Market for “Ideas”: Commercialization Strategies for Technology Entrepreneurs</cite>
+                  <span class="publication-author">By Joshua Gans and Scott Stern</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">120</span>
+                <div>
+                  <cite>Business Models, Business Strategy and Innovation</cite>
+                  <span class="publication-author">By David Teece</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">121</span>
+                <div>
+                  <cite>Business Models and Dynamic Capabilities</cite>
+                  <span class="publication-author">By David Teece</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">122</span>
+                <div>
+                  <cite>Benefiting from Innovation: Value Creation, Value Appropriation and the Role of Industry Architectures</cite>
+                  <span class="publication-author">By Michael Jacobides, Thorbjørn Knudsen, and Mie Augier</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">123</span>
+                <div>
+                  <cite>Value-Based Business Strategy</cite>
+                  <span class="publication-author">By Adam Brandenburger and Harborne Stuart</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">124</span>
+                <div>
+                  <cite>How Do Value Creation and Competition Determine Whether a Firm Appropriates Value?</cite>
+                  <span class="publication-author">By Glenn MacDonald and Michael Ryall</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">125</span>
+                <div>
+                  <cite>Towards an Economic Theory of the Multiproduct Firm</cite>
+                  <span class="publication-author">By David J. Teece</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">126</span>
+                <div>
+                  <cite>Diversification, Ricardian Rents, and Tobin’s q</cite>
+                  <span class="publication-author">By Cynthia A. Montgomery and Birger Wernerfelt</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">127</span>
+                <div>
+                  <cite>Related Diversification, Core Competences and Corporate Performance</cite>
+                  <span class="publication-author">By Constantinos C. Markides and Peter J. Williamson</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">128</span>
+                <div>
+                  <cite>Inter-Temporal Economies of Scope, Organizational Modularity, and the Dynamics of Diversification</cite>
+                  <span class="publication-author">By Constance E. Helfat and Kathleen M. Eisenhardt</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">129</span>
+                <div>
+                  <cite>The Cost of Capital, Corporation Finance and the Theory of Investment</cite>
+                  <span class="publication-author">By Franco Modigliani and Merton H. Miller</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">130</span>
+                <div>
+                  <cite>Corporate Financing and Investment Decisions When Firms Have Information That Investors Do Not Have</cite>
+                  <span class="publication-author">By Stewart C. Myers and Nicholas S. Majluf</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">131</span>
+                <div>
+                  <cite>Determinants of Corporate Borrowing</cite>
+                  <span class="publication-author">By Stewart Myers</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">132</span>
+                <div>
+                  <cite>Separation of Ownership and Control</cite>
+                  <span class="publication-author">By Eugene Fama and Michael Jensen</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">133</span>
+                <div>
+                  <cite>Agency Costs of Free Cash Flow, Corporate Finance, and Takeovers</cite>
+                  <span class="publication-author">By Michael Jensen</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">134</span>
+                <div>
+                  <cite>Internal Capital Markets and the Competition for Corporate Resources</cite>
+                  <span class="publication-author">By Jeremy C. Stein</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">135</span>
+                <div>
+                  <cite>Strategy Making as Iterated Processes of Resource Allocation</cite>
+                  <span class="publication-author">By Tomo Noda and Joseph L. Bower</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">136</span>
+                <div>
+                  <cite>The Allocation of Talent: Implications for Growth</cite>
+                  <span class="publication-author">By Kevin Murphy, Andrei Shleifer, and Robert Vishny</span>
+                </div>
+              </li>
+            </ol>
+          </section>
+
+          <section class="publication-section" id="publications-advanced-extensions" aria-labelledby="publications-advanced-extensions-heading">
+            <header class="publication-section-header">
+              <span class="publication-section-index">07</span>
+              <div>
+                <p class="eyebrow">Publications</p>
+                <h2 id="publications-advanced-extensions-heading">Advanced General-Canon Extensions</h2>
+              </div>
+              <span class="publication-count">7 works</span>
+            </header>
+            <ol class="publication-list">
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">137</span>
+                <div>
+                  <cite>The Boundaries of the Firm Revisited</cite>
+                  <span class="publication-author">By Bengt Holmström and John Roberts</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">138</span>
+                <div>
+                  <cite>Uncertain Imitability: An Analysis of Interfirm Differences in Efficiency Under Competition</cite>
+                  <span class="publication-author">By Steven A. Lippman and Richard P. Rumelt</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">139</span>
+                <div>
+                  <cite>Deliberate Learning and the Evolution of Dynamic Capabilities</cite>
+                  <span class="publication-author">By Maurizio Zollo and Sidney G. Winter</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">140</span>
+                <div>
+                  <cite>Competing Technologies, Increasing Returns, and Lock-In by Historical Events</cite>
+                  <span class="publication-author">By W. Brian Arthur</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">141</span>
+                <div>
+                  <cite>Technological Discontinuities and Organizational Environments</cite>
+                  <span class="publication-author">By Michael L. Tushman and Philip Anderson</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">142</span>
+                <div>
+                  <cite>Technological Discontinuities and Dominant Designs: A Cyclical Model of Technological Change</cite>
+                  <span class="publication-author">By Philip Anderson and Michael L. Tushman</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">143</span>
+                <div>
+                  <cite>Entry, Exit, Growth, and Innovation over the Product Life Cycle</cite>
+                  <span class="publication-author">By Steven Klepper</span>
+                </div>
+              </li>
+            </ol>
+          </section>
+
+          <section class="publication-section" id="publications-doku-assurance" aria-labelledby="publications-doku-assurance-heading">
+            <header class="publication-section-header">
+              <span class="publication-section-index">08</span>
+              <div>
+                <p class="eyebrow">Publications</p>
+                <h2 id="publications-doku-assurance-heading">Doku Assurance and Financial Contracting</h2>
+              </div>
+              <span class="publication-count">5 works</span>
+            </header>
+            <ol class="publication-list">
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">144</span>
+                <div>
+                  <cite>Financial Intermediation and Delegated Monitoring</cite>
+                  <span class="publication-author">By Douglas W. Diamond</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">145</span>
+                <div>
+                  <cite>On Financial Contracting: An Analysis of Bond Covenants</cite>
+                  <span class="publication-author">By Clifford W. Smith Jr. and Jerold B. Warner</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">146</span>
+                <div>
+                  <cite>An Incomplete Contracts Approach to Financial Contracting</cite>
+                  <span class="publication-author">By Philippe Aghion and Patrick Bolton</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">147</span>
+                <div>
+                  <cite>Covenants and Collateral as Incentives to Monitor</cite>
+                  <span class="publication-author">By Raghuram G. Rajan and Andrew Winton</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">148</span>
+                <div>
+                  <cite>Debt and Seniority: An Analysis of the Role of Hard Claims in Constraining Management</cite>
+                  <span class="publication-author">By Oliver Hart and John Moore</span>
+                </div>
+              </li>
+            </ol>
+          </section>
+
+          <section class="publication-section" id="publications-further" aria-labelledby="publications-further-heading">
+            <header class="publication-section-header">
+              <span class="publication-section-index">09</span>
+              <div>
+                <p class="eyebrow">Publications</p>
+                <h2 id="publications-further-heading">Further</h2>
+              </div>
+              <span class="publication-count">31 works</span>
+            </header>
+            <ol class="publication-list">
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">149</span>
+                <div>
+                  <cite>The Nature of the Firm</cite>
+                  <span class="publication-author">By Ronald Coase</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">150</span>
+                <div>
+                  <cite>The Use of Knowledge in Society</cite>
+                  <span class="publication-author">By Friedrich Hayek</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">151</span>
+                <div>
+                  <cite>Administrative Behavior</cite>
+                  <span class="publication-author">By Herbert Simon</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">152</span>
+                <div>
+                  <cite>Organizations</cite>
+                  <span class="publication-author">By James March and Herbert Simon</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">153</span>
+                <div>
+                  <cite>The Problem of Social Cost</cite>
+                  <span class="publication-author">By Ronald Coase</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">154</span>
+                <div>
+                  <cite>Markets and Hierarchies: Analysis and Antitrust Implications</cite>
+                  <span class="publication-author">By Oliver E. Williamson</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">155</span>
+                <div>
+                  <cite>Production, Information Costs, and Economic Organization</cite>
+                  <span class="publication-author">By Armen Alchian and Harold Demsetz</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">156</span>
+                <div>
+                  <cite>Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure</cite>
+                  <span class="publication-author">By Michael Jensen and William Meckling</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">157</span>
+                <div>
+                  <cite>The Economic Institutions of Capitalism</cite>
+                  <span class="publication-author">By Oliver E. Williamson</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">158</span>
+                <div>
+                  <cite>The Costs and Benefits of Ownership: A Theory of Vertical and Lateral Integration</cite>
+                  <span class="publication-author">By Sanford Grossman and Oliver Hart</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">159</span>
+                <div>
+                  <cite>Property Rights and the Nature of the Firm</cite>
+                  <span class="publication-author">By Oliver Hart and John Moore</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">160</span>
+                <div>
+                  <cite>Firms, Contracts, and Financial Structure</cite>
+                  <span class="publication-author">By Oliver Hart</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">161</span>
+                <div>
+                  <cite>The Market for Lemons: Quality Uncertainty and the Market Mechanism</cite>
+                  <span class="publication-author">By George Akerlof</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">162</span>
+                <div>
+                  <cite>Job Market Signaling</cite>
+                  <span class="publication-author">By Michael Spence</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">163</span>
+                <div>
+                  <cite>Equilibrium in Competitive Insurance Markets: An Essay on the Economics of Imperfect Information</cite>
+                  <span class="publication-author">By Michael Rothschild and Joseph Stiglitz</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">164</span>
+                <div>
+                  <cite>Moral Hazard and Observability</cite>
+                  <span class="publication-author">By Bengt Holmström</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">165</span>
+                <div>
+                  <cite>Multitask Principal-Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design</cite>
+                  <span class="publication-author">By Bengt Holmström and Paul Milgrom</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">166</span>
+                <div>
+                  <cite>Formal and Real Authority in Organizations</cite>
+                  <span class="publication-author">By Philippe Aghion and Jean Tirole</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">167</span>
+                <div>
+                  <cite>Interpersonal Authority in a Theory of the Firm</cite>
+                  <span class="publication-author">By Eric Van den Steen</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">168</span>
+                <div>
+                  <cite>Relational Contracts and the Theory of the Firm</cite>
+                  <span class="publication-author">By George Baker, Robert Gibbons, and Kevin Murphy</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">169</span>
+                <div>
+                  <cite>Contracts as Reference Points</cite>
+                  <span class="publication-author">By Oliver Hart and John Moore</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">170</span>
+                <div>
+                  <cite>Economics, Organization, and Management</cite>
+                  <span class="publication-author">By Paul Milgrom and John Roberts</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">171</span>
+                <div>
+                  <cite>The Modern Firm: Organizational Design for Performance and Growth</cite>
+                  <span class="publication-author">By John Roberts</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">172</span>
+                <div>
+                  <cite>The Economics of Modern Manufacturing: Technology, Strategy, and Organization</cite>
+                  <span class="publication-author">By Paul Milgrom and John Roberts</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">173</span>
+                <div>
+                  <cite>Managerial Economics and Organizational Architecture</cite>
+                  <span class="publication-author">By James Brickley, Clifford Smith, and Jerold Zimmerman</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">174</span>
+                <div>
+                  <cite>The Mechanisms of Governance</cite>
+                  <span class="publication-author">By Oliver E. Williamson</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">175</span>
+                <div>
+                  <cite>Contract Theory</cite>
+                  <span class="publication-author">By Patrick Bolton and Mathias Dewatripont</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">176</span>
+                <div>
+                  <cite>The Theory of Incentives: The Principal-Agent Model</cite>
+                  <span class="publication-author">By Jean-Jacques Laffont and David Martimort</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">177</span>
+                <div>
+                  <cite>The Theory of Industrial Organization</cite>
+                  <span class="publication-author">By Jean Tirole</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">178</span>
+                <div>
+                  <cite>The Limits of Organization</cite>
+                  <span class="publication-author">By Kenneth Arrow</span>
+                </div>
+              </li>
+              <li class="publication-item">
+                <span class="publication-number" aria-hidden="true">179</span>
+                <div>
+                  <cite>Economic Theory of Teams</cite>
+                  <span class="publication-author">By Jacob Marschak and Roy Radner</span>
+                </div>
+              </li>
+            </ol>
+          </section>
+
+        <footer class="publications-closing">
+          <p class="eyebrow">Reading marathon</p>
+          <p>The list moves from foundational textbooks to the papers and books that shaped how I think about firms, capabilities, architecture, operations, platforms, and capital.</p>
+        </footer>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Jörg Doku</strong>
+        <span>AI systems, company building, and investing.</span>
+      </div>
+      <ul class="footer-links" aria-label="Footer links">
+        <li><a data-contact="email" href="mailto:jorgdoku@gmail.com">Email</a></li>
+        <li><a data-contact="linkedin" href="https://linkedin.com/in/jorgdoku">LinkedIn</a></li>
+        <li><a data-contact="x" href="https://x.com/JorgDoku">X</a></li>
+      </ul>
+    </footer>
+  </div>
+</body>
+</html>
