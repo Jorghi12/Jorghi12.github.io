@@ -3,15 +3,52 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f4f0e8">
-  <meta name="description" content="Jörg Doku">
-  <title>Jörg Doku</title>
+  <meta name="theme-color" content="#131514">
+  <meta name="description" content="Jörg Doku works on AI infrastructure.">
+  <meta name="author" content="Jörg Doku">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://jorgdoku.com/">
+  <title>Jörg Doku — AI Infrastructure</title>
   <link rel="stylesheet" href="home.css">
 </head>
 <body>
-  <main>
-    <h1>Jörg Doku</h1>
-    <p>Building something new!</p>
+  <main class="page">
+    <header class="intro">
+      <h1>Jörg Doku</h1>
+      <p class="lead">I work on AI infrastructure.</p>
+      <p class="intro-copy">
+        Previously, I was Head of AI at RunPod and a research engineer at
+        Google Brain and FAIR. I’ve also worked on AI infrastructure at
+        Fluidstack.
+      </p>
+      <a class="contact-link" href="mailto:jorgdoku@gmail.com">jorgdoku@gmail.com</a>
+    </header>
+
+    <section class="selected-work" aria-labelledby="selected-work-title">
+      <h2 id="selected-work-title">Selected work</h2>
+
+      <article class="work-entry">
+        <h3>Inference serving at RunPod</h3>
+        <p>
+          I built an open-source inference-serving engine, scaled it across the
+          user base, and helped harden it for production reliability. The work
+          included production vLLM inference and ML deployment.
+        </p>
+      </article>
+
+      <article class="work-entry">
+        <h3>GPU reliability at Fluidstack</h3>
+        <p>
+          I worked on automated GPU failure detection and recovery across
+          Kubernetes, Argo CD, and bare-metal environments, along with
+          utilization measurement and fleet observability.
+        </p>
+      </article>
+    </section>
+
+    <footer class="closing">
+      <p>If you’d like to talk, <a href="mailto:jorgdoku@gmail.com">send me an email</a>.</p>
+    </footer>
   </main>
 </body>
 </html>
